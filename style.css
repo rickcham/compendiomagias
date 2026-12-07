@@ -1,0 +1,217 @@
+* {
+    box-sizing: border-box;
+}
+
+.regras {
+    background-color: #eee;
+    padding: 5px;
+}
+
+.regras > details {
+    margin: 5px 0;
+    padding: 5px;
+}
+
+.regras p,
+.regras li {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+body {
+    max-width: 800px;
+    margin: 10px auto;
+    padding: 0 12px 24px;
+    color: #111;
+    background: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url('b97cd057ebf95b32a96d5b97bd6fffd0.jpg');
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 14px;
+    border: 2px solid #111;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 1.15rem;
+    font-variant: small-caps;
+    font-weight: 500;
+        font-family: "MedievalSharp", cursive;
+
+}
+
+#searchInput {
+    width: min(320px, 55%);
+    padding: 7px 9px;
+    border: 1px solid #777;
+    border-radius: 3px;
+    color: #111;
+    background: #fff;
+    font: inherit;
+}
+
+h2{
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;  
+}
+
+.controls {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 9px 0;
+        font-family: "MedievalSharp", cursive;
+}
+
+.controls > details {
+    position: relative;
+    padding: 5px 9px;
+    border: 1px solid #888;
+    background: #f4f4f4;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.controls button {
+    margin: 5px 3px 2px 0;
+    padding: 4px 8px;
+    border: 1px solid #888;
+    border-radius: 2px;
+    color: #111;
+    background: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.controls button:hover,
+.controls button.ativo {
+    color: #fff;
+    background: #333;
+}
+
+.filtros[open] {
+    flex: 1;
+    
+}
+
+.filtros{
+        font-family: "MedievalSharp", cursive;
+}
+
+.filtros > details {
+    display: inline-block;
+    vertical-align: top;
+    margin: 8px 8px 0 0;
+}
+
+.filtros > details summary {
+    margin-bottom: 4px;
+    
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 7px;
+}
+
+.carta {
+    min-width: 0;
+    padding: 6px 9px 8px;
+    border: 1px solid #111;
+    background: #fff;
+    overflow-wrap: anywhere;
+}
+
+.carta-cabecalho {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #111;
+}
+
+.carta h2 {
+    margin: 0;
+    font-size: 1.08rem;
+    font-variant: small-caps;
+    font-weight: 500;
+}
+
+.escola {
+    flex: 0 0 auto;
+    font-size: 0.75rem;
+    font-style: italic;
+}
+
+.metadados {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3px 10px;
+    margin: 6px 0;
+    font-size: 0.78rem;
+}
+
+.metadados p {
+    margin: 0;
+}
+
+.metadados strong {
+    font-weight: 600;
+}
+
+.descricao {
+    border-top: 1px solid #bbb;
+    padding-top: 5px;
+    font-size: 0.8rem;
+    line-height: 1.35;
+}
+
+.descricao summary {
+    font-size: 0.78rem;
+}
+
+.descricao p {
+    margin: 6px 0 0;
+    white-space: pre-line;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin-top: 8px;
+        padding: 0 8px 20px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        gap: 8px;
+        padding: 8px 10px;
+    }
+
+    .topbar h1 {
+        font-size: 1rem;
+    }
+
+    #searchInput {
+        width: 65%;
+    }
+
+    .controls {
+        flex-wrap: wrap;
+    }
+}

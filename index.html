@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grimório de Magias</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+<header class="topbar">
+    <h1>Grimório</h1>
+    <input type="text" id="searchInput" placeholder="Pesquisar magia..." aria-label="Pesquisar magia">
+</header>
+
+<nav class="controls" aria-label="Controles das magias">
+    <details class="ordem">
+        <summary>Ordenar</summary>
+        <button id="ordemNome">Nome</button>
+        <button id="ordemCirculo">Círculo</button>
+    </details>
+
+    <details class="filtros">
+        <summary>Filtros</summary>
+
+     <details>
+<summary> Escola</summary>
+<button class = "filtro" data-category="escola" data-type="Abjuração">Abjuração</button>
+<button class = "filtro" data-category="escola" data-type="Adivinhação">Adivinhação</button>
+<button class = "filtro" data-category="escola" data-type="Conjuração">Conjuração</button>
+<button class = "filtro" data-category="escola" data-type="Encantamento">Encantamento</button>
+<button class = "filtro" data-category="escola" data-type="Evocação">Evocação</button>
+<button class = "filtro" data-category="escola" data-type="Ilusão">Ilusão</button>
+<button class = "filtro" data-category="escola" data-type="Necromancia">Necromancia</button>
+<button class = "filtro" data-category="escola" data-type="Transmutação">Transmutação</button>
+<button class = "filtro" data-category="escola" data-type="Eletromagnetismo">Eletromagnetismo</button>
+
+
+     </details>
+
+
+
+
+
+     <details>
+        <summary>Classe</summary>
+        <button class = "filtro" data-category="classes" data-type="Bardo">Bardo</button>
+        <button class = "filtro" data-category="classes" data-type="Bruxo">Bruxo</button>
+        <button class = "filtro" data-category="classes" data-type="Clérigo">Clérigo</button>
+        <button class = "filtro" data-category="classes" data-type="Druida">Druida</button>
+        <button class = "filtro" data-category="classes" data-type="Feiticeiro">Feiticeiro</button>
+        <button class = "filtro" data-category="classes" data-type="Mago">Mago</button>
+        <button class = "filtro" data-category="classes" data-type="Paladino">Paladino</button>
+        <button class = "filtro" data-category="classes" data-type="Patrulheiro">Patrulheiro</button>
+         <button class = "filtro" data-category="classes" data-type="Arcanista">Arcanista</button>
+          <button class = "filtro" data-category="classes" data-type="Kitsune">Kitsune</button>
+           <button class = "filtro" data-category="classes" data-type="Mago_vermelho">Mago vermelho</button>
+            <button class = "filtro" data-category="classes" data-type="Necromante">Necromante</button>
+                  <button class = "filtro" data-category="classes" data-type="Duelista">Duelista Arcano</button>
+                      <button class = "filtro" data-category="classes" data-type="N/A">N/A</button>
+</details>
+
+    <details>
+        <summary> Círculo</summary>
+        <button class = "filtro" data-category="circulo" data-type="0">0</button>
+        <button class = "filtro" data-category="circulo" data-type="1">1</button>
+        <button class = "filtro" data-category="circulo" data-type="2">2</button>
+        <button class = "filtro" data-category="circulo" data-type="3">3</button>
+        <button class = "filtro" data-category="circulo" data-type="4">4</button>
+        <button class = "filtro" data-category="circulo" data-type="5">5</button>
+        <button class = "filtro" data-category="circulo" data-type="6">6</button>
+        <button class = "filtro" data-category="circulo" data-type="7">7</button>
+        <button class = "filtro" data-category="circulo" data-type="8">8</button>
+        <button class = "filtro" data-category="circulo" data-type="9">9</button>
+
+           </details>
+
+<details>
+    <summary>Etiqueta</summary>
+<button class = "filtro" data-category="etiqueta" data-type ="Dano">Dano</button>
+<button class = "filtro" data-category="etiqueta" data-type="Cura/Proteção">Cura/Proteção</button>
+<button class = "filtro" data-category="etiqueta" data-type="Exploração">Exploração</button>
+<button class = "filtro" data-category="etiqueta" data-type="Comunicação">Comunicação</button>
+<button class = "filtro" data-category="etiqueta" data-type="Buff">Buff</button>
+<button class = "filtro" data-category="etiqueta" data-type="Debuff">Debuff</button>
+<button class = "filtro" data-category="etiqueta" data-type="Invocação">Invocação</button>
+<button class = "filtro" data-category="etiqueta" data-type="Teleporte">Teleporte</button>
+<button class = "filtro" data-category="etiqueta" data-type="detecção">detecção</button>
+<button class = "filtro" data-category="etiqueta" data-type="Social">Social</button>
+<button class = "filtro" data-category="etiqueta" data-type="Utilidade">Utilidade</button>
+
+
+</details>
+
+</details>
+
+<details class="regras">
+    <summary>Regras Especiais</summary>
+
+    <details>
+        <summary>Magias com a tag Buff</summary>
+        <p>
+            Você só pode ter um máximo de 3 magias com a etiqueta
+            (Buff) ativas ao mesmo tempo. Você pode enquadrar qualquer
+            feitiço que não exija concentração e garanta benefícios
+            aqui, como Passos Longos, Falsa Vitalidade, Ajuda etc.
+        </p>
+    </details>
+
+    <details>
+        <summary>Palavras do Poder</summary>
+        <ul>
+            <li>Uma criatura afetada por uma Palavra do Poder não pode ser afetada pela mesma Palavra do Poder pelo próximo minuto.</li>
+            <li>O componente vocal nunca pode ser ignorado; ele é a própria Palavra do Poder.</li>
+            <li>Para ser afetada, a criatura precisa ser capaz de ouvir você.</li>
+            <li>Todas as Palavras do Poder têm Alcance: 18 metros e Componentes: V.</li>
+        </ul>
+    </details>
+
+    <details>
+        <summary>Magias de Mordekaiser</summary>
+        <p>
+            Uma criatura só pode usar as magias de Mordekaiser caso tenha
+            16 de Constituição ou mais (18 de Carisma, caso seja um
+            Arcanista). Essas magias tomam da própria essência da criatura
+            que as usa para fazer seus efeitos, podendo a pessoa sacrificar
+            mais de si para amplificá-las.
+        </p>
+        <p>
+            A amplificação só pode ser feita por alguém com o talento
+            Adepto das Cinzas, a modificação Arcano Mutilante ou a
+            subclasse de Necromante Adepto de Mordekaiser.
+        </p>
+        <p>
+            Caso o dano rolado de uma magia fosse reduzir você a 0 pontos
+            de vida, a magia falha, mas o espaço não é gasto.
+        </p>
+    </details>
+
+    <details>
+        <summary>Magias de Eletromagnetismo</summary>
+        <p>
+            Magias de Eletromagnetismo não podem ser aprendidas normalmente.
+            Elas só podem ser usadas por uma criatura que aprendeu os
+            conceitos do eletromagnetismo, pois não são apenas feitiços,
+            mas sim a aplicação de conceitos eletromagnéticos através
+            da magia.
+        </p>
+        <p>
+            Por isso, elas não podem ser anotadas em pergaminhos nem
+            copiadas por características de outras criaturas incapazes
+            de usar esses conceitos. Um mestre pode conceder a capacidade
+            de usá-las através de treinamento, uma modificação de
+            Arcanista ou um talento.
+        </p>
+    </details>
+</details>
+</nav>
+
+
+
+
+
+<div id="Magias" class="container">
+
+</div>
+    
+<script src="script.js"></script> 
+</body>
+</html>                 
